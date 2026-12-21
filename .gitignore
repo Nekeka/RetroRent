@@ -433,6 +433,11 @@ test-results/
 # Icon must end with two \r
 Icon
 
+/.claude
+/docs
+.CLAUDE.md
+.PROGRESS.md
+.ROADMAP.md
 
 # Thumbnails
 ._*
@@ -481,5 +486,3 @@ $RECYCLE.BIN/
 # Vim temporary swap files
 *.swp
 
-/.claude
-/docs
